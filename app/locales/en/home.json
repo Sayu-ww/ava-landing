@@ -1,0 +1,260 @@
+{
+	"promoBanner-block": {
+		"title": ["video surveillance", "with artificial", "intelligence"],
+		"list": [
+			"Privacy and security",
+			"High processing speed",
+			"Reduced server costs",
+			"Automatic threat detection"
+		],
+		"button": "View solutions"
+	},
+
+	"aboutProject-block": {
+		"h2": "About the project",
+		"title": ["Security", "Autonomy", "High performance"],
+		"text": [
+			"Operates locally — protects data and prevents leaks. AI analyzes events in real time, reducing staff workload: monitoring is possible even with a single operator",
+			"Every recorded event is accompanied by an automatic incident clip, and notifications are instantly delivered to the app",
+			"Optimized neural networks running on CPU processors deliver high performance without the need for expensive GPU servers"
+		]
+	},
+
+	"solution-block": {
+		"h2": "Solutions",
+		"NavLinks": [
+			"Human detection",
+			"Animal detection",
+			"Zone exit detection",
+			"Traffic collisions"
+		]
+	},
+
+	"price-block": {
+		"h2": "Plans and licenses",
+		"local": {
+			"title": "Local deployment",
+			"description": "We deploy the system on your devices (Linux and iOS) — fast, secure, and private",
+			"list": [
+				"AI detection of predefined events",
+				"Full control over the video stream without the cloud",
+				"Annual license"
+			],
+			"heading": {
+				"text": "Price",
+				"price": "1 250 $",
+				"period": "/year"
+			},
+			"text": "Training the system for one custom event included as a gift",
+			"button": "Submit request"
+		},
+		"cloud": {
+			"title": "Cloud solution",
+			"description": "We deploy the system in the cloud — convenient and scalable for your needs",
+			"list": [
+				"AI detection of predefined events",
+				"Fast launch without hardware investment",
+				"Flexible pricing depending on the number of cameras"
+			],
+			"heading": {
+				"text": "Price",
+				"price": "from 100 $",
+				"period": "/per camera per month"
+			},
+			"text": "Training the system for one custom event included as a gift (with annual payment)",
+			"button": "Submit request"
+		},
+		"promoBanner": {
+			"h2": "AI Training: Customizing the System for Your Unique Events",
+			"text": "We adapt the system's neural network to recognize unique events, objects, and actions specific to your environment — whether it's an industrial site, retail space, logistics center, or another scenario. You get a system tailored to your individual use cases and needs",
+			"button": "Submit request"
+		}
+	},
+
+	"FAQ-block": {
+		"h2": "Frequently Asked Questions",
+		"questions": [
+			{
+				"question": "How quickly does the system detect and notify about incidents?",
+				"answer": [
+					{
+						"text": "The system detects an event within no more than 3 seconds from the moment it occurs and sends a notification to the application."
+					},
+					{
+						"text": "Video stream analysis is performed at a configurable frequency — from 5 to 20 seconds, depending on site conditions and the expected frequency of events."
+					},
+					{
+						"text": "This makes it possible to balance response speed, computational load, and recognition accuracy."
+					}
+				]
+			},
+			{
+				"question": "Is AI training required for my specific site or type of events?",
+				"answer": [
+					{
+						"text": "The system supports a set of pre-trained scenarios that can be launched at the site immediately after installation."
+					},
+					{
+						"text": "If recognition of unique or highly specific events is required, additional neural network training is carried out for the customer’s specific conditions and objectives."
+					}
+				]
+			},
+			{
+				"question": "Is an internet connection required for the system to operate?",
+				"answer": [
+					{
+						"text": "With local deployment, the system is fully autonomous and can operate without an internet connection, using only the site’s local network."
+					},
+					{
+						"text": "If a cloud-based deployment is selected, a stable internet connection is required for system operation and video stream transmission."
+					}
+				]
+			},
+			{
+				"question": "Does the system run locally, in the cloud, or in a hybrid mode?",
+				"answer": [
+					{
+						"text": "The system supports a flexible deployment architecture:",
+						"list": [
+							"locally — on the customer’s computing infrastructure",
+							"in the cloud — on infrastructure provided by the AVA distributor"
+						]
+					},
+					{
+						"text": "The choice depends on security requirements, scalability, and available resources."
+					}
+				]
+			},
+			{
+				"question": "How does the system work at night or in bad weather?",
+				"answer": [
+					{
+						"text": "In adverse weather conditions (rain, snow, fog), recognition accuracy may decrease; however, the system continues to operate and record events."
+					},
+					{
+						"text": "For night-time operation:",
+						"list": [
+							"external lighting is required, or",
+							"cameras with infrared (IR) illumination can be used"
+						]
+					},
+					{
+						"text": "The system is compatible with all types of cameras that support a minimum resolution of 480 pixels, including IR cameras."
+					}
+				]
+			},
+			{
+				"question": "Is a GPU-accelerated server required, or is a CPU sufficient?",
+				"answer": [
+					{
+						"text": "The system can operate on both CPUs and GPU accelerators."
+					},
+					{
+						"text": "In practice, it has demonstrated high performance:",
+						"list": [
+							"on Apple Silicon processors (including Apple M4)",
+							"on servers and workstations with GPU acceleration"
+						]
+					},
+					{
+						"text": "The choice of configuration depends on the number of cameras, scenario complexity, and processing speed requirements."
+					}
+				]
+			},
+			{
+				"question": "Where is video stored: locally, in the cloud, or on third-party servers?",
+				"answer": [
+					{
+						"text": "Video recordings are stored on the deployment site — on local servers or the customer’s infrastructure."
+					},
+					{
+						"text": "In the case of cloud-based processing, only the video stream required for analysis is transmitted to the cloud, without long-term archive storage, which increases data security and control."
+					}
+				]
+			},
+			{
+				"question": "Where are incident notifications delivered?",
+				"answer": [
+					{
+						"text": "All incident notifications are delivered to the notification center of the AVA desktop application, available for:",
+						"list": ["Windows", "macOS"]
+					},
+					{
+						"text": "Operators receive real-time alerts with the ability to quickly jump to the relevant video fragment."
+					}
+				]
+			},
+			{
+				"question": "How does the system adapt to unique events at my site?",
+				"answer": [
+					{
+						"text": "After launch, the system requires several days to adapt to real site conditions (lighting, camera angles, behavioral patterns)."
+					},
+					{
+						"text": "When deployed at a new site, AVA specialists perform:",
+						"list": [
+							"initial configuration",
+							"parameter tuning",
+							"model fine-tuning to the specifics of the environment"
+						]
+					}
+				]
+			},
+			{
+				"question": "How long does it take to train the AI for my specific task?",
+				"answer": [
+					{
+						"text": "Training the system to recognize new, previously unsupported events takes from 1 to 2 months."
+					},
+					{
+						"text": "The timeframe depends on:",
+						"list": [
+							"scenario complexity",
+							"available volume of video data",
+							"requirements for recognition accuracy and robustness"
+						]
+					}
+				]
+			},
+			{
+				"question": "Is it possible to use facial recognition or license plate recognition technologies?",
+				"answer": [
+					{
+						"text": "Yes, the system can be extended with modules for facial recognition, license plate recognition, and other analytical technologies."
+					},
+					{
+						"text": "Such features are enabled upon request and in compliance with applicable personal data protection laws."
+					}
+				]
+			}
+		]
+	},
+
+	"layout": {
+		"navLinks": ["About", "Solutions", "Pricing"],
+		"orderButton": "Submit request",
+		"contacts": "Contacts:",
+		"policy": "Privacy policy",
+		"entitlement": "All rights reserved"
+	},
+	"modalWindow": {
+		"h2": "contact us:",
+		"h3": "Request a solution:",
+		"fullName": "Enter your information",
+		"placeholderFullName": "Enter full name",
+		"placeholderUserContact": "Email / Phone number / Telegram username",
+		"local": "Local server",
+		"cloud": "Cloud solution",
+		"countOfCameras": "Number of cameras",
+		"AILearning": "Neural network training required for your unique event",
+		"comment": "Comment",
+		"placeholderComment": "Enter your comment",
+		"button": "Submit request"
+	},
+
+	"mobileModalMenu": {
+		"links": ["About", "Solutions", "Pricing"],
+		"contactsTitle": "Contact us",
+		"orderButton": "Submit request"
+	}
+}

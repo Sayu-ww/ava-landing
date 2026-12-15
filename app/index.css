@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans:
+		"Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+		"Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+	--color-gray: #1d1d20;
+	--color-semi-dark-gray: #2f2f2f;
+	--color-dark-gray: #18181b;
+	--color-soft-gray: #969696;
+	--color-gray-950: #1f1f23;
+	--color-gray-1050: #1f1f23b2;
+	--color-gray-850: #353539;
+	--color-gray-550: #6f6f6f;
+
+	--color-pink-950: #9901f6;
+	--color-pink-350: #c566ff;
+	--color-pink-370: #be5bff;
+	--color-soft-pink: #bd8bf8;
+	--color-pink-450: #f257a000;
+	--color-pink-650: #e31b53;
+	--color-pink-purple: color-mix(
+		in srgb,
+		var(--color-pink-950) 50%,
+		var(--color-purple-850) 50%
+	);
+
+	--color-purple-550: #711aff;
+	--color-purple-850: #4f01cf;
+	--color-purple-950: #9900f699;
+	--color-soft-purple: #745ce8;
+	--color-purple-1050: #532572;
+	--color-purple-555: #8a41c4;
+	--color-purple-955: #9802f5;
+
+	--color-soft-black: #0e0e10;
+
+	--color-red-550: #ff000099;
+
+	--image-pink-purple-gradient: linear-gradient(
+		268.86deg,
+		#c08df9 14.38%,
+		#725ae7 100.46%
+	);
+	--shadow-f-icon: inset 0px 4px 30px 0px;
+	--shadow-circle: -5px 0px 100px 100px;
+	--shadow-ellipse: -5px 0px 100px 100px;
+
+	--font-raleway: "Raleway";
+	--font-poppins: "Poppins";
+	--font-inter: "Inter";
+
+	--text-4_5xl: 2.5rem;
+	--text-3_5xl: 2rem;
+	--text-xxs: 0.59rem;
+
+	--image-first-block-bg: url("/abstract-background-banner-colorful.webp");
+	--image-mobile-block-1-bg: url("/mobile-block-1-bg.webp");
+	--image-block-2-im-1-bg: url("/block-2-im-1-bg.webp");
+	--image-block-2-im-2and3: url("/block-2-im-2&3-bg.webp");
+	--image-block-3-im-1and2-bg: url("/block-3-im-1and2-bg.webp");
+	--image-block-3-im-2and2-bg: url("/block-3-im-2and2-bg.webp");
+	--image-clock-3-im-5-bg: url("/block-3-im-5-bg.webp");
+	--image-mobile-adapt-the-system-bg: url("/mobile-adapt-the-system-bg.webp");
+	--image-footer-bg: url("/footer-bg.svg");
+	--image-footer-mobile-bg: url("/footer-mobile-bg.svg");
+	--image-solution-block-bg: url("/solution-block-bg.svg");
+	--image-solution-block-video-bg: url("/solution-block-video-bg.svg");
+	--image-solution-block-car-photo: url("/solution-block-video-photo-example.webp");
+	--image-modal-window-bg: url("/abstract-background-banner.webp");
+
+	--radius-2_5xl: 1.25rem;
+
+	--animate-switch-on: switch 0.4s ease-out forwards;
+	@keyframes switch {
+		0% {
+			background-color: var(--color-gray-550);
+		}
+		20% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 20%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 20%, transparent)
+			);
+		}
+		30% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 30%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 30%, transparent)
+			);
+		}
+		40% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 40%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 40%, transparent)
+			);
+		}
+		50% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 50%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 50%, transparent)
+			);
+		}
+		60% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 60%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 60%, transparent)
+			);
+		}
+		70% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 70%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 70%, transparent)
+			);
+		}
+		80% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 80%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 80%, transparent)
+			);
+		}
+		90% {
+			background: linear-gradient(
+				to right,
+				color-mix(in srgb, var(--color-pink-950) 90%, transparent),
+				color-mix(in srgb, var(--color-purple-850) 90%, transparent)
+			);
+		}
+		100% {
+			background: linear-gradient(
+				to right,
+				var(--color-pink-950),
+				var(--color-purple-850)
+			);
+		}
+	}
+
+	--animate-appear-to-left: appear-to-left 0.3s ease-out forwards;
+	@keyframes appear-to-left {
+		0% {
+			transform: translateX(100%);
+		}
+		100% {
+			transform: translateX(0%);
+		}
+	}
+
+	--animate-gradient-flow-right: gradient-flow-right 0.3s ease-in-out forwards;
+	@keyframes gradient-flow-right {
+		0% {
+			background-position: 0% 50%;
+		}
+		100% {
+			background-position: 100% 50%;
+		}
+	}
+
+	--animate-gradient-flow-left: gradient-flow-left 0.3s ease-in-out forwards;
+	@keyframes gradient-flow-left {
+		0% {
+			background-position: 100% 50%;
+		}
+		100% {
+			background-position: 0% 50%;
+		}
+	}
+}
+
+@utility bg-length-* {
+	background-size: calc(100% * --value(number)) calc(100% * --value(number));
+}
+
+@layer utilities {
+	.pink-purple-gradient-right {
+		@apply from-pink-950 to-purple-850;
+	}
+	.hover\:pink-purple-gradient-right {
+		@apply hover:from-pink-950 hover:to-purple-850;
+	}
+}
+
+html,
+body {
+	scroll-behavior: smooth;
+	@apply bg-dark-gray dark:bg-dark-gray;
+
+	@media (prefers-color-scheme: dark) {
+		color-scheme: dark;
+	}
+	-ms-overflow-style: none;
+}
+
+img {
+	user-select: none;
+	-webkit-user-drag: none;
+	-khtml-user-drag: none;
+	-moz-user-drag: none;
+	-o-user-drag: none;
+	pointer-events: auto;
+}
+
+.faq-answer {
+	display: grid;
+	grid-template-rows: 0fr;
+	overflow: hidden;
+	transition: grid-template-rows 300ms ease;
+}
+
+.faq-answer-open {
+	grid-template-rows: 1fr;
+}
+
+.faq-answer-content {
+	min-height: 0;
+}

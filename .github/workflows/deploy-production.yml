@@ -1,0 +1,72 @@
+name: PRODUCTION - Build and deploy AVA landing production
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Build and deploy app
+    runs-on: [self-hosted, ava, landing, production]
+    env:
+      ENV_FILE: .env
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: Prepare envs
+        run: |
+          rm -f $ENV_FILE
+          touch $ENV_FILE
+
+          echo COMPOSE_PROJECT_NAME=production-ava-landing >> $ENV_FILE
+          echo DOMAIN=ava-security.services >> $ENV_FILE
+
+      - name: Start docker compose
+        run: |
+          docker compose -f docker-compose.yml --env-file $ENV_FILE up -d --build
+
+  cleanup:
+    name: Cleanup docker build
+    runs-on: [self-hosted, ava, landing, production]
+    needs: [deploy]
+    if: always()
+    steps:
+      - name: Prune old images
+        run: |
+          docker system prune -a -f
+
+  notify:
+    name: Notify via telegram
+    runs-on: [self-hosted, ava, landing, production]
+    needs: [deploy]
+    if: always()
+    steps:
+      - name: Send notification on success
+        uses: appleboy/telegram-action@master
+        if: ${{ contains(join(needs.*.result, ','), 'success') }}
+        with:
+          to: ${{ secrets.TELEGRAM_CHAT_ID }}
+          token: ${{ secrets.TELEGRAM_TOKEN }}
+          message: |
+            ✅ Build success for AVA landing-${{ github.ref_name }}
+            
+            By ${{ github.actor }}
+            Commit message: ${{ github.event.commits[0].message }}
+            
+            See changes: https://github.com/${{ github.repository }}/commit/${{github.sha}}
+      - name: Send notification on failure
+        uses: appleboy/telegram-action@master
+        if: ${{ contains(join(needs.*.result, ','), 'failure') }}
+        with:
+          to: ${{ secrets.TELEGRAM_CHAT_ID }}
+          token: ${{ secrets.TELEGRAM_TOKEN }}
+          message: |
+            ❌ Build failed for AVA landing-${{ github.ref_name }}
+            
+            By ${{ github.actor }}
+            Commit message: ${{ github.event.commits[0].message }}
+            
+            See changes: https://github.com/${{ github.repository }}/commit/${{github.sha}}

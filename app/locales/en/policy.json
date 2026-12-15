@@ -1,0 +1,131 @@
+{
+	"title": "Privacy Policy",
+	"site": "Website: ",
+	"effectiveDate": "Effective date: 03.11.2025",
+	"intro": "This Privacy Policy defines the procedure for processing and protecting the personal data of users of the website https://ava-security.services (hereinafter — the “Website”) in accordance with the requirements of Federal Law of the Russian Federation No. 152-FZ of July 27, 2006 “On Personal Data”.",
+	"rules": [
+		{
+			"title": "General Provisions",
+			"items": [
+				{
+					"text": "By using the Website, the user confirms their consent to this Privacy Policy."
+				},
+				{
+					"text": "The Policy applies to all personal data that may be obtained from the user when using the Website."
+				}
+			]
+		},
+		{
+			"title": "Personal Data Collected on the Website",
+			"items": [
+				{
+					"text": "When submitting the feedback form on the Website, the user voluntarily provides the following data:",
+					"list": [
+						"Email address;",
+						"Message containing the text of the inquiry or question."
+					]
+				},
+				{
+					"text": "When visiting the Website, anonymized data is automatically collected using Yandex.Metrica:",
+					"list": [
+						"IP address;",
+						"Device type and browser;",
+						"Visited pages;",
+						"Session duration and other anonymized parameters."
+					]
+				},
+				{
+					"text": "The Website uses cookies to store user preferences and analyze traffic."
+				}
+			]
+		},
+		{
+			"title": "The Website uses cookies to store user preferences and analyze traffic.",
+			"items": [
+				{
+					"text": "Personal data is collected and processed for the following purposes:",
+					"list": [
+						"Processing user inquiries sent through the feedback form;",
+						"Improving the Website and user experience;",
+						"Statistical analysis using Yandex.Metrica;",
+						"Ensuring the functioning of the Website."
+					]
+				}
+			]
+		},
+		{
+			"title": "Conditions for Data Processing and Storage",
+			"items": [
+				{
+					"text": "Personal data is processed on a lawful and fair basis, strictly within the purposes specified in Section 3."
+				},
+				{
+					"text": "Data received through the feedback form is forwarded to the website administrator’s email and is not stored on the server."
+				},
+				{
+					"text": "The storage period of the data is limited to the time required to respond to the user's inquiry."
+				},
+				{
+					"text": "Anonymized Yandex.Metrica data is stored in accordance with Yandex’s policy."
+				}
+			]
+		},
+		{
+			"title": "Transfer of Personal Data",
+			"items": [
+				{
+					"text": "Personal data is not transferred to third parties and is not used for marketing or advertising mailings."
+				},
+				{
+					"text": "Data may be provided to government authorities only in cases provided for by the legislation of the Russian Federation."
+				}
+			]
+		},
+		{
+			"title": "User Rights",
+			"items": [
+				{
+					"text": "The user has the right to:",
+					"list": [
+						"Know what data is being processed;",
+						"Request correction or deletion of their data;",
+						"Withdraw consent to data processing by sending a request to the email address."
+					]
+				}
+			]
+		},
+		{
+			"title": "Protection of Personal Data",
+			"items": [
+				{
+					"text": "The Website Administration takes organizational and technical measures to protect personal data from unlawful access and loss."
+				}
+			]
+		},
+		{
+			"title": "Use of Cookies",
+			"items": [
+				{
+					"text": "Cookies are used to save user settings and analyze behavior on the Website."
+				},
+				{
+					"text": "The user can disable cookies in their browser settings, which may limit the functionality of the Website."
+				}
+			]
+		},
+		{
+			"title": "Feedback",
+			"items": [
+				{
+					"text": "To exercise their rights or for any questions related to personal data processing, the user can contact:"
+				},
+				{
+					"text": "Email: "
+				},
+				{
+					"text": "Website: "
+				}
+			]
+		}
+	]
+}
